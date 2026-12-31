@@ -9,7 +9,7 @@
     <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/download/v0.6.0/PalmDesk-0.6.0-Android.apk"><img width="295" src="assets/android.svg" alt="下载安卓手机版"></a>
   </p>
   <p><strong>v0.6.0</strong>　·　<a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/download/v0.6.0/PalmDesk-0.6.0-Windows-x64-Setup.exe">电脑直接下载 EXE</a>　·　<a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/download/v0.6.0/PalmDesk-0.6.0-Android.apk">手机直接下载 APK</a></p>
-  <img src="assets/phone.png" width="144" alt="手机扫码打开下载页">
+  <img src="assets/phone.png" width="164" alt="手机扫码打开下载页">
   <p>用安卓相机扫码打开下载页，无需手动传安装包。</p>
 </div>
 
