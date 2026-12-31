@@ -85,9 +85,15 @@
     <details><summary>两个安装包都要下载吗？</summary><p>电脑上点「下载 Windows 版」，运行下载的 EXE 安装程序。安卓手机上点「下载安卓版」，打开 APK 并按系统提示确认。已安装一端时，只下载另一端即可。当前支持 Windows x64 和 Android 8 及以上的 ARM64、x86_64 设备，暂不支持 iPhone。</p></details>
     <details><summary>下载了，在哪里找到安装包？</summary><p>电脑上按 Ctrl + J 打开浏览器下载记录。手机上打开「文件管理」里的「下载」。如果微信内无法下载，请在右上角菜单选择使用浏览器打开。安装前请核对下载来源，遇到安全警告请先确认文件。</p></details>
     <details><summary>出门后可以直接连接吗？</summary><p>普通连接时，手机和电脑可以用内置 Tailscale。保持电脑开机、联网、清醒并开启共享，最小化即可。用已配对手机打开「我的电脑」，点「连接」。<a class="preview" href="assets/trusted.png" data-caption="手机端 · 我的电脑">查看手机操作截图</a></p></details>
-    <details><summary>电脑锁屏或重启后怎么登录？</summary><p>当前版本需在电脑上安装系统版 Tailscale，并使用支持远程桌面主机的 Windows 版本。打开电脑端「外出访问」检查配置。重启前还要确认系统 Tailscale 已开启无人值守。先普通连接一次同步证书，再用手机点「Windows 登录」。手机只需安装 PalmDesk。</p></details>
+    <details><summary>电脑锁屏或重启后怎么登录？</summary>
+      <p>两端升级到 0.7.0 或更高版本，无需另装 Tailscale。电脑须支持远程桌面主机并启用网络级身份验证（NLA）。Windows 家庭版仅支持普通连接。</p>
+      <p>① 在电脑「外出访问」中点「启用内置登录」，确认管理员提示，再授权 palmdesk-login 加入手机所在的 Tailscale 网络。<a class="preview" href="assets/access.png" data-caption="电脑端 · 外出访问">查看设置截图</a></p>
+      <p>② 电脑开启共享，用已信任的手机点一次「连接」同步证书。退出普通连接后，点「Windows 登录」，输入 Windows 账户密码，不能用 PIN。</p>
+      <p>③ 出门前在电脑旁，用手机流量分别试一次锁屏和重启后登录。保持电脑通电、联网且不休眠。停止普通共享后登录服务仍运行，可在「外出访问」中移除。</p>
+    </details>
+    <details><summary>安卓可以截屏和录屏吗？</summary><p>首页和普通远控默认允许。要保护桌面内容，点悬浮球打开「禁止截屏与录屏」。扫码、配对确认、输入邀请串和整个「Windows 登录」会话始终受保护。分享前记得遮盖设备和个人信息。</p></details>
     <details><summary>怎么用手机打字、删除或切换屏幕？</summary><p>横屏后点右侧悬浮球可打开键盘、切换屏幕或改用触控板。输入后点「填入电脑」，用「电脑退格」删除电脑上的文字。<a class="preview" href="assets/remote.png" data-caption="手机端 · 悬浮工具球">查看工具球</a>　<a class="preview" href="assets/keyboard.png" data-caption="手机端 · 输入与退格">查看键盘</a></p></details>
-    <details><summary>如何确认文件来源、更新软件？</summary><p>本页的安装包直接来自 QuasarYard 的 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest">GitHub 发布页</a>。Windows 安装包尚无 Authenticode 签名，可核对 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest/download/SHA256SUMS.txt">SHA-256 校验值</a>。从预览版切换时需手动安装一次，安卓正式版需重新配对。正式版可点首页版本号检查更新。</p></details>
+    <details><summary>如何确认文件来源、更新软件？</summary><p>本页的安装包直接来自 QuasarYard 的 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest">GitHub 发布页</a>。Windows 安装包尚无 Authenticode 签名，可核对 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest/download/SHA256SUMS.txt">SHA-256 校验值</a>。从预览版切换时需手动安装并重新配对一次。正式版会自动检查更新，也可点首页版本号手动检查。安卓安装前需要在系统界面确认。</p></details>
   </div>
 </section>
 </main>

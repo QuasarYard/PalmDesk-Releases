@@ -24,8 +24,17 @@
 ## 出门前
 
 - 保持电脑联网、开机并开启共享。先关掉手机 Wi-Fi，用移动数据实际连接一次。
-- 安卓只需安装 PalmDesk。要连接锁屏或刚重启的电脑，当前版本还需电脑上的系统 Tailscale 和支持远程桌面主机的 Windows 版本。请先检查电脑端「外出访问」。
+- 两端使用 0.7.0 或更高版本，只需安装 PalmDesk。安卓首页和普通远控默认允许截屏。点悬浮球可开启「禁止截屏与录屏」。配对信息和整个 Windows 登录会话仍受保护。
+- 使用 0.6.0 正式版可在首页点版本号检查更新。安卓需要系统确认安装，电脑支持差分更新。
 - Windows 安装包暂未做 Authenticode 签名。可对照 [SHA-256 校验值](https://github.com/QuasarYard/PalmDesk-Releases/releases/latest/download/SHA256SUMS.txt)核实文件。预览版用户切换到安卓正式版需要重新配对一次。
+
+### 锁屏或重启后登录
+
+1. 电脑需支持 Windows 远程桌面主机并开启网络级身份验证（NLA）。家庭版可使用普通远控。
+2. 在电脑「外出访问」点「启用内置登录」，确认管理员提示，授权 `palmdesk-login` 加入手机所在的 Tailscale 网络。[查看设置截图](assets/access.png)
+3. 在电脑上开启共享，已信任的手机点一次「连接」完成同步。退出普通连接，点「Windows 登录」，使用 Windows 账户密码，不能使用 Hello PIN。
+
+内置登录服务默认关闭。启用后随 Windows 启动，退出桌面程序不会停止服务。可在「外出访问」移除。已通过隔离环境测试，真实 Windows 锁屏和重启后的账户登录尚未实测。请先在电脑旁用移动数据试连，确保设备保持联网且不休眠。
 
 [使用指南](https://quasaryard.github.io/PalmDesk-Releases/#guide) · [常见问题](https://quasaryard.github.io/PalmDesk-Releases/#faq) · [历史版本](https://github.com/QuasarYard/PalmDesk-Releases/releases)
 
