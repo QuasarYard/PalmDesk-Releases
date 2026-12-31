@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080f1e">
+<title>PalmDesk 掌上桌面 · Windows 和安卓官方下载</title>
+<meta name="description" content="用安卓手机操作自己的 Windows 电脑。下载电脑端和手机端，按图示扫码配对。">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="m1 3.8 9-1.2v8.7H1zM11.4 2.4 23 .8v10.5H11.4zM1 12.7h9v8.7l-9-1.2zm10.4 0H23v10.5l-11.6-1.6z"/></symbol>
+  <symbol id="apk" viewBox="0 0 24 24"><path d="M7 8 4.8 4m12.2 4 2.2-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path fill="currentColor" fill-rule="evenodd" d="M.7 18c.1-6.4 5-11.2 11.3-11.2S23.2 11.6 23.3 18zm5.7-4.6a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 1 0 0 2.16zm11.2 0a1.08 1.08 0 1 0 0-2.16 1.08 1.08 0 1 0 0 2.16z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.25.77-.54v-2.12c-3.12.67-3.78-1.33-3.78-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.23.71-1.52-2.49-.28-5.11-1.25-5.11-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.97 0 0 .95-.3 3.1 1.15a10.9 10.9 0 0 1 5.64 0c2.14-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.97.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.13 5.55.4.35.76 1.04.76 2.1v3.12c0 .29.2.64.77.54A11.25 11.25 0 0 0 12 1"/></symbol>
+</svg>
+<header><nav class="width">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="38" height="38">PalmDesk<span>掌上桌面</span></a>
+  <a href="#guide">使用指南</a>
+  <a href="#faq">常见问题</a>
+  <a class="git" href="https://github.com/QuasarYard/PalmDesk-Releases" aria-label="打开 GitHub 发布仓库"><svg aria-hidden="true"><use href="#github"/></svg><span>GitHub</span><svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+</nav></header>
+<main>
+<section id="download" class="hero">
+  <div class="width split">
+    <div class="intro">
+      <a class="release" href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest"><i></i>正式版 <b>v0.6.0</b><span>查看更新</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <h1>用手机，<br><em>控制你的电脑</em></h1>
+      <p class="subtitle">电脑和手机各装一次，扫码配对。<br>出门也能查看桌面、处理弹窗、输入文字。</p>
+      <div class="buttons">
+        <a id="windows" class="download" href="https://github.com/QuasarYard/PalmDesk-Releases/releases/download/v0.6.0/PalmDesk-0.6.0-Windows-x64-Setup.exe">
+          <svg class="os" aria-hidden="true"><use href="#win"/></svg>
+          <span><strong>下载 Windows 版</strong><small>电脑端 · x64 · 104 MB</small></span>
+          <svg class="dl" aria-hidden="true"><use href="#down"/></svg>
+        </a>
+        <a id="android" class="download" href="https://github.com/QuasarYard/PalmDesk-Releases/releases/download/v0.6.0/PalmDesk-0.6.0-Android.apk">
+          <svg class="os" aria-hidden="true"><use href="#apk"/></svg>
+          <span><strong>下载安卓版</strong><small>手机端 · Android 8+ · 61 MB</small></span>
+          <svg class="dl" aria-hidden="true"><use href="#down"/></svg>
+        </a>
+      </div>
+      <div class="forPhone">
+        <a class="qr preview" href="assets/phone.png" data-caption="安卓手机用相机扫码，打开下载页"><img src="assets/phone.png" alt="放大安卓下载页二维码" width="78" height="78"></a>
+        <div><strong>手机扫描二维码下载</strong><p>用安卓相机扫码，打开此下载页</p></div>
+      </div>
+      <p class="mobile-tip">在电脑浏览器打开同一个页面，下载 Windows 版。<button id="copy" type="button">复制网址</button></p>
+      <p id="feedback" role="status"></p>
+    </div>
+    <div class="scene" role="img" aria-label="安卓手机横屏显示正在控制的 Windows 双屏桌面，悬浮工具球已展开">
+      <div class="orbit one"></div><div class="orbit two"></div>
+      <div class="laptop"><div class="display"><img class="wall" src="assets/desk.jpg" width="1600" height="900" alt="" fetchpriority="high"><img class="window" src="assets/windows.png" alt="" width="1888" height="1360"></div><div class="base"></div></div>
+      <div class="phone"><img src="assets/remote.png" alt="" width="1600" height="900"></div>
+    </div>
+  </div>
+</section>
+<section class="width section guide" id="guide">
+  <div class="steps">
+    <h2>三步连上电脑</h2>
+    <p>第一次配对，请把手机带到电脑旁。</p>
+    <div class="step-list">
+      <a class="step active" href="assets/windows.png" data-caption="电脑端 · 选择内置 Tailscale，再点击「连接 Tailscale 并共享」">
+        <b>1</b><span><strong>电脑开启共享</strong><small>打开电脑端，选择「内置 Tailscale」，点「连接 Tailscale 并共享」。登录后等配对二维码出现。</small></span>
+      </a>
+      <a class="step" href="assets/android.png" data-caption="手机端 · 登录同一个网络后，点「扫码配对」">
+        <b>2</b><span><strong>手机扫码配对</strong><small>打开安卓版，启用内置 Tailscale 并登录同一网络。点「扫码配对」，扫描电脑应用里的二维码。</small></span>
+      </a>
+      <a class="step" href="assets/confirm.png" data-caption="电脑端 · 核对数字后允许控制">
+        <b>3</b><span><strong>核对数字，允许控制</strong><small>确认两边的六位数一致，再在电脑上点「允许控制」。勾选「信任此手机」后，下次可直接连接。</small></span>
+      </a>
+    </div>
+  </div>
+  <figure class="viewer">
+    <a class="preview" id="shot" href="assets/windows.png" data-caption="电脑端 · 开启共享"><img src="assets/windows.png" alt="电脑端开启共享" loading="lazy"></a>
+    <figcaption><span id="title">电脑端 · 开启共享</span><button type="button" id="zoom">放大查看 <svg aria-hidden="true"><use href="#arrow"/></svg></button></figcaption>
+  </figure>
+</section>
+<section class="width section faq" id="faq">
+  <div><h2>常见问题</h2><p>准备出门前，先用手机流量试连一次。</p></div>
+  <div class="answers">
+    <details><summary>两个安装包都要下载吗？</summary><p>电脑上点「下载 Windows 版」，运行下载的 EXE 安装程序。安卓手机上点「下载安卓版」，打开 APK 并按系统提示确认。已安装一端时，只下载另一端即可。当前支持 Windows x64 和 Android 8 及以上的 ARM64、x86_64 设备，暂不支持 iPhone。</p></details>
+    <details><summary>下载了，在哪里找到安装包？</summary><p>电脑上按 Ctrl + J 打开浏览器下载记录。手机上打开「文件管理」里的「下载」。如果微信内无法下载，请在右上角菜单选择使用浏览器打开。安装前请核对下载来源，遇到安全警告请先确认文件。</p></details>
+    <details><summary>出门后可以直接连接吗？</summary><p>普通连接时，手机和电脑可以用内置 Tailscale。保持电脑开机、联网、清醒并开启共享，最小化即可。用已配对手机打开「我的电脑」，点「连接」。<a class="preview" href="assets/trusted.png" data-caption="手机端 · 我的电脑">查看手机操作截图</a></p></details>
+    <details><summary>电脑锁屏或重启后怎么登录？</summary><p>当前版本需在电脑上安装系统版 Tailscale，并使用支持远程桌面主机的 Windows 版本。打开电脑端「外出访问」检查配置。重启前还要确认系统 Tailscale 已开启无人值守。先普通连接一次同步证书，再用手机点「Windows 登录」。手机只需安装 PalmDesk。</p></details>
+    <details><summary>怎么用手机打字、删除或切换屏幕？</summary><p>横屏后点右侧悬浮球可打开键盘、切换屏幕或改用触控板。输入后点「填入电脑」，用「电脑退格」删除电脑上的文字。<a class="preview" href="assets/remote.png" data-caption="手机端 · 悬浮工具球">查看工具球</a>　<a class="preview" href="assets/keyboard.png" data-caption="手机端 · 输入与退格">查看键盘</a></p></details>
+    <details><summary>如何确认文件来源、更新软件？</summary><p>本页的安装包直接来自 QuasarYard 的 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest">GitHub 发布页</a>。Windows 安装包尚无 Authenticode 签名，可核对 <a href="https://github.com/QuasarYard/PalmDesk-Releases/releases/latest/download/SHA256SUMS.txt">SHA-256 校验值</a>。从预览版切换时需手动安装一次，安卓正式版需重新配对。正式版可点首页版本号检查更新。</p></details>
+  </div>
+</section>
+</main>
+<footer class="width"><a class="brand" href="#top"><img src="assets/logo.svg" width="27" height="27" alt="">PalmDesk</a><span>画面使用演示数据</span><a href="https://github.com/QuasarYard/PalmDesk-Releases/releases">历史版本 ↗</a></footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <div><span id="caption"></span><button type="button" autofocus aria-label="关闭图片">×</button></div>
+  <img alt="">
+</dialog>
+</body>
+</html>
